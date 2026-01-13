@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [ICODIP Automation Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="com.hackathon.listeners.ExtentTestListener"/>
+  </listeners>
+  <test thread-count="3" parallel="tests" name="API Tests(failed)">
+    <groups>
+      <run>
+        <include name="api"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.hackathon.api.WorkflowAPITest">
+        <methods>
+          <include name="reviewerCannotApproveWithoutPermission"/>
+          <include name="createWorkflowWithMissingFields_shouldReturn400"/>
+          <include name="createWorkflowsFromJson_shouldReturn201AndMatchSchema"/>
+          <include name="viewerCanOnlyViewWorkflows"/>
+          <include name="adminCanCreateWorkflow"/>
+        </methods>
+      </class> <!-- com.hackathon.api.WorkflowAPITest -->
+      <class name="com.hackathon.api.AuthAPITest">
+        <methods>
+          <include name="loginWithInvalidPassword_shouldReturn401"/>
+        </methods>
+      </class> <!-- com.hackathon.api.AuthAPITest -->
+      <class name="com.hackathon.api.WorkflowApprovalAPITest">
+        <methods>
+          <include name="adminCanApproveWorkflow"/>
+          <include name="managerCanRejectWorkflow"/>
+          <include name="invalidWorkflowIdShouldReturn404"/>
+          <include name="viewerCannotRejectWorkflow"/>
+          <include name="reviewerCannotApproveWorkflow"/>
+        </methods>
+      </class> <!-- com.hackathon.api.WorkflowApprovalAPITest -->
+      <class name="com.hackathon.api.ErrorHandlingAPITest">
+        <methods>
+          <include name="createWorkflowWithMalformedJson_shouldReturn400"/>
+          <include name="requestWithoutToken_shouldReturn401"/>
+          <include name="viewerTryingToCreateWorkflow_shouldReturn403"/>
+          <include name="requestWithInvalidToken_shouldReturn401"/>
+        </methods>
+      </class> <!-- com.hackathon.api.ErrorHandlingAPITest -->
+    </classes>
+  </test> <!-- API Tests(failed) -->
+  <test thread-count="3" parallel="tests" name="UI Tests(failed)">
+    <parameter name="browser" value="chrome"/>
+    <groups>
+      <run>
+        <include name="ui"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.hackathon.ui.AdminUserTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="adminCanCreateEditAndDeleteUser"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.AdminUserTest -->
+      <class name="com.hackathon.ui.ReviewerWorkflowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="reviewerCanCreateAndViewWorkflow"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ReviewerWorkflowTest -->
+      <class name="com.hackathon.ui.ManagerWorkflowTest">
+        <methods>
+          <include name="managerCanCreateAndViewWorkflow"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ManagerWorkflowTest -->
+      <class name="com.hackathon.ui.AdminWorkflowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="adminCanCreateAndViewWorkflow"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.AdminWorkflowTest -->
+      <class name="com.hackathon.ui.AdminDashboardTest">
+        <methods>
+          <include name="adminShouldSeeAllTabs"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.AdminDashboardTest -->
+      <class name="com.hackathon.ui.SettingsTest">
+        <methods>
+          <include name="adminCanUpdatePassword"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.SettingsTest -->
+      <class name="com.hackathon.ui.ReviewerDashboardTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="reviewerShouldSeeLimitedTabs"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ReviewerDashboardTest -->
+      <class name="com.hackathon.ui.ViewerWorkflowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="viewerCanOnlyViewWorkflows"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ViewerWorkflowTest -->
+      <class name="com.hackathon.ui.ReportsTest">
+        <methods>
+          <include name="adminCanExportUsersAndWorkflows"/>
+          <include name="tearDown"/>
+          <include name="viewerCannotExportAnything"/>
+          <include name="setUp"/>
+          <include name="managerCanExportUsersAndWorkflows"/>
+          <include name="reviewerCanExportOnlyWorkflows"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ReportsTest -->
+      <class name="com.hackathon.ui.LoginTest">
+        <methods>
+          <include name="loginAsAdmin_shouldRedirectToDashboard"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.LoginTest -->
+    </classes>
+  </test> <!-- UI Tests(failed) -->
+</suite> <!-- Failed suite [ICODIP Automation Suite] -->

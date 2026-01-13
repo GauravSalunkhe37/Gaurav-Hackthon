@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Hackathon Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="All Groups(failed)">
+    <groups>
+      <run>
+        <include name="api"/>
+        <include name="security"/>
+        <include name="ui"/>
+        <include name="performance"/>
+        <include name="accessibility"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.hackathon.ui.AdminUserTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="adminCanCreateEditAndDeleteUser"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.AdminUserTest -->
+      <class name="com.hackathon.api.AuthAPITest">
+        <methods>
+          <include name="loginWithInvalidPassword_shouldReturn401"/>
+          <include name="getWorkflows_withoutAuthHeader_shouldReturn401"/>
+          <include name="loginWithMissingCredentials_shouldReturn400"/>
+          <include name="callInvalidEndpoint_shouldReturn404"/>
+          <include name="createWorkflow_withInvalidToken_shouldReturn401"/>
+          <include name="loginWithInvalidCredentials_shouldReturn401"/>
+          <include name="createWorkflow_withMalformedPayload_shouldReturn400"/>
+          <include name="loginWithValidCredentials_shouldReturnToken" invocation-numbers="0 1 2 3"/>
+          <include name="loginWithMissingFields_shouldReturn400"/>
+        </methods>
+      </class> <!-- com.hackathon.api.AuthAPITest -->
+      <class name="com.hackathon.ui.ManagerWorkflowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="managerCanCreateAndViewWorkflow"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ManagerWorkflowTest -->
+      <class name="com.hackathon.ui.AdminWorkflowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="adminCanCreateAndViewWorkflow"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.AdminWorkflowTest -->
+      <class name="com.hackathon.ui.ViewerWorkflowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="viewerCanOnlyViewWorkflows"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ViewerWorkflowTest -->
+      <class name="com.hackathon.api.WorkflowApprovalAPITest">
+        <methods>
+          <include name="adminCanApproveWorkflow"/>
+          <include name="invalidWorkflowIdShouldReturn404"/>
+          <include name="managerCanRejectWorkflow"/>
+          <include name="reviewerCannotApproveWorkflow"/>
+          <include name="viewerCannotRejectWorkflow"/>
+        </methods>
+      </class> <!-- com.hackathon.api.WorkflowApprovalAPITest -->
+      <class name="com.hackathon.ui.ReportsTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="viewerCannotExportAnything"/>
+          <include name="setUp"/>
+          <include name="reviewerCanExportOnlyWorkflows"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ReportsTest -->
+      <class name="com.hackathon.api.ErrorHandlingAPITest">
+        <methods>
+          <include name="createWorkflowWithMalformedJson_shouldReturn400"/>
+          <include name="requestWithoutToken_shouldReturn401"/>
+          <include name="viewerTryingToCreateWorkflow_shouldReturn403"/>
+          <include name="requestWithInvalidToken_shouldReturn401"/>
+        </methods>
+      </class> <!-- com.hackathon.api.ErrorHandlingAPITest -->
+      <class name="com.hackathon.ui.LoginTest">
+        <methods>
+          <include name="loginAsAdmin_shouldRedirectToDashboard"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.LoginTest -->
+      <class name="com.hackathon.ui.ReviewerWorkflowTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="reviewerCanCreateAndViewWorkflow"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.hackathon.ui.ReviewerWorkflowTest -->
+      <class name="com.hackathon.api.WorkflowAPITest">
+        <methods>
+          <include name="createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected"/>
+          <include name="createWorkflowWithMissingFields_shouldReturn400"/>
+          <include name="reviewerCannotApproveWithoutPermission"/>
+          <include name="createWorkflowsFromJson_shouldReturn201AndMatchSchema"/>
+          <include name="viewerCannotCreateWorkflow_shouldReturn403"/>
+          <include name="createWorkflow_withInvalidToken_shouldReturn401"/>
+          <include name="createWorkflow_withMalformedPayload_shouldReturn400"/>
+          <include name="viewerCanOnlyViewWorkflows"/>
+          <include name="adminCanCreateWorkflow"/>
+          <include name="callInvalidEndpoint_shouldReturn404"/>
+          <include name="getWorkflows_withoutAuthHeader_shouldReturn401"/>
+          <include name="createWorkflow_withSQLInjection_shouldReturn400OrSanitize"/>
+        </methods>
+      </class> <!-- com.hackathon.api.WorkflowAPITest -->
+    </classes>
+  </test> <!-- All Groups(failed) -->
+</suite> <!-- Failed suite [Hackathon Test Suite] -->

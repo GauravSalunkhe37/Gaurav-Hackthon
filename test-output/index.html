@@ -1,0 +1,2290 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 17 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Hackathon_Full_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Hackathon Full Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Hackathon_Full_Suite" class="navigator-link ">
+                    <span>C:\Users\kk\OneDrive\Desktop\Hackthon\Hackathon\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Hackathon_Full_Suite" class="navigator-link ">
+                    <span class="test-stats">3 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Hackathon_Full_Suite" class="navigator-link ">
+                    <span>2 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Hackathon_Full_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Hackathon_Full_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Hackathon_Full_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Hackathon_Full_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">44 methods, 17 failed,  16 skipped,  11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Hackathon_Full_Suite" class="hide-methods failed suite-Hackathon_Full_Suite"> (hide)</a> <!-- hide-methods failed suite-Hackathon_Full_Suite -->
+                      <a href="#" panel-name="suite-Hackathon_Full_Suite" class="show-methods failed suite-Hackathon_Full_Suite"> (show)</a> <!-- show-methods failed suite-Hackathon_Full_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Hackathon_Full_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="adminCanApproveWorkflow">adminCanApproveWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="callInvalidEndpoint_shouldReturn404">callInvalidEndpoint_shouldReturn404</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="callInvalidEndpoint_shouldReturn404">callInvalidEndpoint_shouldReturn404</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="createWorkflowWithMalformedJson_shouldReturn400">createWorkflowWithMalformedJson_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflowWithMissingFields_shouldReturn400">createWorkflowWithMissingFields_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflow_withInvalidToken_shouldReturn401">createWorkflow_withInvalidToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="createWorkflow_withInvalidToken_shouldReturn401">createWorkflow_withInvalidToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflow_withMalformedPayload_shouldReturn400">createWorkflow_withMalformedPayload_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="createWorkflow_withMalformedPayload_shouldReturn400">createWorkflow_withMalformedPayload_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="getWorkflows_withoutAuthHeader_shouldReturn401">getWorkflows_withoutAuthHeader_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="getWorkflows_withoutAuthHeader_shouldReturn401">getWorkflows_withoutAuthHeader_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="invalidWorkflowIdShouldReturn404">invalidWorkflowIdShouldReturn404</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="managerCanRejectWorkflow">managerCanRejectWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="reviewerCannotApproveWithoutPermission">reviewerCannotApproveWithoutPermission</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="reviewerCannotApproveWorkflow">reviewerCannotApproveWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowApprovalAPITest" class="method navigator-link" hash-for-method="viewerCannotRejectWorkflow">viewerCannotRejectWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="viewerTryingToCreateWorkflow_shouldReturn403">viewerTryingToCreateWorkflow_shouldReturn403</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Hackathon_Full_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Hackathon_Full_Suite" class="hide-methods skipped suite-Hackathon_Full_Suite"> (hide)</a> <!-- hide-methods skipped suite-Hackathon_Full_Suite -->
+                      <a href="#" panel-name="suite-Hackathon_Full_Suite" class="show-methods skipped suite-Hackathon_Full_Suite"> (show)</a> <!-- show-methods skipped suite-Hackathon_Full_Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Hackathon_Full_Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.AdminWorkflowTest" class="method navigator-link" hash-for-method="adminCanCreateAndViewWorkflow">adminCanCreateAndViewWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.AdminUserTest" class="method navigator-link" hash-for-method="adminCanCreateEditAndDeleteUser">adminCanCreateEditAndDeleteUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="adminCanExportUsersAndWorkflows">adminCanExportUsersAndWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.SettingsTest" class="method navigator-link" hash-for-method="adminCanToggleThemeAndNotifications">adminCanToggleThemeAndNotifications</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.SettingsTest" class="method navigator-link" hash-for-method="adminCanUpdatePassword">adminCanUpdatePassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.AdminDashboardTest" class="method navigator-link" hash-for-method="adminShouldSeeAllTabs">adminShouldSeeAllTabs</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.LoginTest" class="method navigator-link" hash-for-method="loginAsAdmin_shouldRedirectToDashboard">loginAsAdmin_shouldRedirectToDashboard</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ManagerWorkflowTest" class="method navigator-link" hash-for-method="managerCanCreateAndViewWorkflow">managerCanCreateAndViewWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="managerCanExportUsersAndWorkflows">managerCanExportUsersAndWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ManagerDashboardTest" class="method navigator-link" hash-for-method="managerShouldSeeLimitedTabs">managerShouldSeeLimitedTabs</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ReviewerWorkflowTest" class="method navigator-link" hash-for-method="reviewerCanCreateAndViewWorkflow">reviewerCanCreateAndViewWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="reviewerCanExportOnlyWorkflows">reviewerCanExportOnlyWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ReviewerDashboardTest" class="method navigator-link" hash-for-method="reviewerShouldSeeLimitedTabs">reviewerShouldSeeLimitedTabs</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ViewerWorkflowTest" class="method navigator-link" hash-for-method="viewerCanOnlyViewWorkflows">viewerCanOnlyViewWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ReportsTest" class="method navigator-link" hash-for-method="viewerCannotExportAnything">viewerCannotExportAnything</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.ui.ViewerDashboardTest" class="method navigator-link" hash-for-method="viewerShouldSeeOnlyWorkflowTab">viewerShouldSeeOnlyWorkflowTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Hackathon_Full_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Hackathon_Full_Suite" class="hide-methods passed suite-Hackathon_Full_Suite"> (hide)</a> <!-- hide-methods passed suite-Hackathon_Full_Suite -->
+                      <a href="#" panel-name="suite-Hackathon_Full_Suite" class="show-methods passed suite-Hackathon_Full_Suite"> (show)</a> <!-- show-methods passed suite-Hackathon_Full_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Hackathon_Full_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="adminCanCreateWorkflow">adminCanCreateWorkflow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="createWorkflowsFromJson_shouldReturn200">createWorkflowsFromJson_shouldReturn200</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithInvalidPassword_shouldReturn401">loginWithInvalidPassword_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithMissingFields_shouldReturn400">loginWithMissingFields_shouldReturn400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)">loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)">loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)">loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.AuthAPITest" class="method navigator-link" hash-for-method="loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)">loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="requestWithInvalidToken_shouldReturn401">requestWithInvalidToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.ErrorHandlingAPITest" class="method navigator-link" hash-for-method="requestWithoutToken_shouldReturn401">requestWithoutToken_shouldReturn401</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Hackathon_Full_Suite" title="com.hackathon.api.WorkflowAPITest" class="method navigator-link" hash-for-method="viewerCanOnlyViewWorkflows">viewerCanOnlyViewWorkflows</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Hackathon_Full_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Hackathon_Full_Suite" class="panel Hackathon_Full_Suite">
+          <div class="suite-Hackathon_Full_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.ErrorHandlingAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflowWithMalformedJson_shouldReturn400">
+                  </a> <!-- createWorkflowWithMalformedJson_shouldReturn400 -->
+                  <span class="method-name">createWorkflowWithMalformedJson_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected 400 Bad Request expected [400] but found [500]
+	at com.hackathon.api.ErrorHandlingAPITest.createWorkflowWithMalformedJson_shouldReturn400(ErrorHandlingAPITest.java:49)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerTryingToCreateWorkflow_shouldReturn403">
+                  </a> <!-- viewerTryingToCreateWorkflow_shouldReturn403 -->
+                  <span class="method-name">viewerTryingToCreateWorkflow_shouldReturn403</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected 403 Forbidden or 401 Unauthorized expected [true] but found [false]
+	at com.hackathon.api.ErrorHandlingAPITest.viewerTryingToCreateWorkflow_shouldReturn403(ErrorHandlingAPITest.java:68)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-failed -->
+          <div class="suite-Hackathon_Full_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.WorkflowApprovalAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanApproveWorkflow">
+                  </a> <!-- adminCanApproveWorkflow -->
+                  <span class="method-name">adminCanApproveWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [500]
+	at com.hackathon.api.WorkflowApprovalAPITest.adminCanApproveWorkflow(WorkflowApprovalAPITest.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="invalidWorkflowIdShouldReturn404">
+                  </a> <!-- invalidWorkflowIdShouldReturn404 -->
+                  <span class="method-name">invalidWorkflowIdShouldReturn404</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [404] but found [500]
+	at com.hackathon.api.WorkflowApprovalAPITest.invalidWorkflowIdShouldReturn404(WorkflowApprovalAPITest.java:92)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerCanRejectWorkflow">
+                  </a> <!-- managerCanRejectWorkflow -->
+                  <span class="method-name">managerCanRejectWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [200] but found [500]
+	at com.hackathon.api.WorkflowApprovalAPITest.managerCanRejectWorkflow(WorkflowApprovalAPITest.java:57)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCannotApproveWorkflow">
+                  </a> <!-- reviewerCannotApproveWorkflow -->
+                  <span class="method-name">reviewerCannotApproveWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at com.hackathon.api.WorkflowApprovalAPITest.reviewerCannotApproveWorkflow(WorkflowApprovalAPITest.java:69)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCannotRejectWorkflow">
+                  </a> <!-- viewerCannotRejectWorkflow -->
+                  <span class="method-name">viewerCannotRejectWorkflow</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at com.hackathon.api.WorkflowApprovalAPITest.viewerCannotRejectWorkflow(WorkflowApprovalAPITest.java:81)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-failed -->
+          <div class="suite-Hackathon_Full_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.AuthAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="callInvalidEndpoint_shouldReturn404">
+                  </a> <!-- callInvalidEndpoint_shouldReturn404 -->
+                  <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;404&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.callInvalidEndpoint_shouldReturn404(AuthAPITest.java:108)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withInvalidToken_shouldReturn401">
+                  </a> <!-- createWorkflow_withInvalidToken_shouldReturn401 -->
+                  <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.createWorkflow_withInvalidToken_shouldReturn401(AuthAPITest.java:62)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withMalformedPayload_shouldReturn400">
+                  </a> <!-- createWorkflow_withMalformedPayload_shouldReturn400 -->
+                  <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.createWorkflow_withMalformedPayload_shouldReturn400(AuthAPITest.java:123)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getWorkflows_withoutAuthHeader_shouldReturn401">
+                  </a> <!-- getWorkflows_withoutAuthHeader_shouldReturn401 -->
+                  <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.AuthAPITest.getWorkflows_withoutAuthHeader_shouldReturn401(AuthAPITest.java:96)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-failed -->
+          <div class="suite-Hackathon_Full_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.hackathon.api.WorkflowAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="callInvalidEndpoint_shouldReturn404">
+                  </a> <!-- callInvalidEndpoint_shouldReturn404 -->
+                  <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;404&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.callInvalidEndpoint_shouldReturn404(WorkflowAPITest.java:135)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflowWithMissingFields_shouldReturn400">
+                  </a> <!-- createWorkflowWithMissingFields_shouldReturn400 -->
+                  <span class="method-name">createWorkflowWithMissingFields_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [400] but found [200]
+	at com.hackathon.api.WorkflowAPITest.createWorkflowWithMissingFields_shouldReturn400(WorkflowAPITest.java:113)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 32 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withInvalidToken_shouldReturn401">
+                  </a> <!-- createWorkflow_withInvalidToken_shouldReturn401 -->
+                  <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.createWorkflow_withInvalidToken_shouldReturn401(WorkflowAPITest.java:56)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflow_withMalformedPayload_shouldReturn400">
+                  </a> <!-- createWorkflow_withMalformedPayload_shouldReturn400 -->
+                  <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.createWorkflow_withMalformedPayload_shouldReturn400(WorkflowAPITest.java:150)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getWorkflows_withoutAuthHeader_shouldReturn401">
+                  </a> <!-- getWorkflows_withoutAuthHeader_shouldReturn401 -->
+                  <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;403&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.hackathon.api.WorkflowAPITest.getWorkflows_withoutAuthHeader_shouldReturn401(WorkflowAPITest.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCannotApproveWithoutPermission">
+                  </a> <!-- reviewerCannotApproveWithoutPermission -->
+                  <span class="method-name">reviewerCannotApproveWithoutPermission</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected 403 Forbidden or 401 Unauthorized expected [true] but found [false]
+	at com.hackathon.api.WorkflowAPITest.reviewerCannotApproveWithoutPermission(WorkflowAPITest.java:98)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-failed -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginAsAdmin_shouldRedirectToDashboard">
+                  </a> <!-- loginAsAdmin_shouldRedirectToDashboard -->
+                  <span class="method-name">loginAsAdmin_shouldRedirectToDashboard</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.SettingsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanToggleThemeAndNotifications">
+                  </a> <!-- adminCanToggleThemeAndNotifications -->
+                  <span class="method-name">adminCanToggleThemeAndNotifications</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanUpdatePassword">
+                  </a> <!-- adminCanUpdatePassword -->
+                  <span class="method-name">adminCanUpdatePassword</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.ReportsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanExportUsersAndWorkflows">
+                  </a> <!-- adminCanExportUsersAndWorkflows -->
+                  <span class="method-name">adminCanExportUsersAndWorkflows</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerCanExportUsersAndWorkflows">
+                  </a> <!-- managerCanExportUsersAndWorkflows -->
+                  <span class="method-name">managerCanExportUsersAndWorkflows</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCanExportOnlyWorkflows">
+                  </a> <!-- reviewerCanExportOnlyWorkflows -->
+                  <span class="method-name">reviewerCanExportOnlyWorkflows</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCannotExportAnything">
+                  </a> <!-- viewerCannotExportAnything -->
+                  <span class="method-name">viewerCannotExportAnything</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.AdminUserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanCreateEditAndDeleteUser">
+                  </a> <!-- adminCanCreateEditAndDeleteUser -->
+                  <span class="method-name">adminCanCreateEditAndDeleteUser</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.AdminWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanCreateAndViewWorkflow">
+                  </a> <!-- adminCanCreateAndViewWorkflow -->
+                  <span class="method-name">adminCanCreateAndViewWorkflow</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.ViewerDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerShouldSeeOnlyWorkflowTab">
+                  </a> <!-- viewerShouldSeeOnlyWorkflowTab -->
+                  <span class="method-name">viewerShouldSeeOnlyWorkflowTab</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.ReviewerDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerShouldSeeLimitedTabs">
+                  </a> <!-- reviewerShouldSeeLimitedTabs -->
+                  <span class="method-name">reviewerShouldSeeLimitedTabs</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.ReviewerWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="reviewerCanCreateAndViewWorkflow">
+                  </a> <!-- reviewerCanCreateAndViewWorkflow -->
+                  <span class="method-name">reviewerCanCreateAndViewWorkflow</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.ManagerDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerShouldSeeLimitedTabs">
+                  </a> <!-- managerShouldSeeLimitedTabs -->
+                  <span class="method-name">managerShouldSeeLimitedTabs</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.ManagerWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="managerCanCreateAndViewWorkflow">
+                  </a> <!-- managerCanCreateAndViewWorkflow -->
+                  <span class="method-name">managerCanCreateAndViewWorkflow</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.AdminDashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminShouldSeeAllTabs">
+                  </a> <!-- adminShouldSeeAllTabs -->
+                  <span class="method-name">adminShouldSeeAllTabs</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.hackathon.ui.ViewerWorkflowTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCanOnlyViewWorkflows">
+                  </a> <!-- viewerCanOnlyViewWorkflows -->
+                  <span class="method-name">viewerCanOnlyViewWorkflows</span>
+                  <div class="stack-trace">org.openqa.selenium.remote.NoSuchDriverException: Unable to obtain: Capabilities {browserName: MicrosoftEdge, ms:edgeOptions: {args: [--start-maximized], excludeSwitches: [enable-automation], extensions: []}}, error Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:48)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:33)
+	at org.openqa.selenium.edge.EdgeDriver.generateExecutor(EdgeDriver.java:71)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:61)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:57)
+	at org.openqa.selenium.edge.EdgeDriver.&lt;init&gt;(EdgeDriver.java:49)
+	at com.hackathon.drivers.DriverFactory.initDriver(DriverFactory.java:16)
+	at com.hackathon.ui.BaseTest.setUp(BaseTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.openqa.selenium.WebDriverException: Command failed with code: 65, executed: [--browser, MicrosoftEdge, --language-binding, java, --output, json]
+error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_143_WINDOWS): error trying to connect: dns error: No such host is known. (os error 11001)
+Build info: version: &apos;4.19.1&apos;, revision: &apos;abe0ee07dc&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: driver.version: EdgeDriver
+	at org.openqa.selenium.manager.SeleniumManager.runCommand(SeleniumManager.java:159)
+	at org.openqa.selenium.manager.SeleniumManager.getDriverPath(SeleniumManager.java:303)
+	at org.openqa.selenium.remote.service.DriverFinder.getPath(DriverFinder.java:45)
+	... 37 more
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-skipped -->
+          <div class="suite-Hackathon_Full_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.api.ErrorHandlingAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="requestWithInvalidToken_shouldReturn401">
+                  </a> <!-- requestWithInvalidToken_shouldReturn401 -->
+                  <span class="method-name">requestWithInvalidToken_shouldReturn401</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="requestWithoutToken_shouldReturn401">
+                  </a> <!-- requestWithoutToken_shouldReturn401 -->
+                  <span class="method-name">requestWithoutToken_shouldReturn401</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-passed -->
+          <div class="suite-Hackathon_Full_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.api.AuthAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithInvalidPassword_shouldReturn401">
+                  </a> <!-- loginWithInvalidPassword_shouldReturn401 -->
+                  <span class="method-name">loginWithInvalidPassword_shouldReturn401</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithMissingFields_shouldReturn400">
+                  </a> <!-- loginWithMissingFields_shouldReturn400 -->
+                  <span class="method-name">loginWithMissingFields_shouldReturn400</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(admin@example.com,admin123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(viewer@example.com,viewer123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(reviewer@example.com,reviewer123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)">
+                  </a> <!-- loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123) -->
+                  <span class="method-name">loginWithValidCredentials_shouldReturnToken</span>
+                  <span class="parameters">(manager@example.com,manager123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-passed -->
+          <div class="suite-Hackathon_Full_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.hackathon.api.WorkflowAPITest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="adminCanCreateWorkflow">
+                  </a> <!-- adminCanCreateWorkflow -->
+                  <span class="method-name">adminCanCreateWorkflow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createWorkflowsFromJson_shouldReturn200">
+                  </a> <!-- createWorkflowsFromJson_shouldReturn200 -->
+                  <span class="method-name">createWorkflowsFromJson_shouldReturn200</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewerCanOnlyViewWorkflows">
+                  </a> <!-- viewerCanOnlyViewWorkflows -->
+                  <span class="method-name">viewerCanOnlyViewWorkflows</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Hackathon_Full_Suite-class-passed -->
+        </div> <!-- panel Hackathon_Full_Suite -->
+        <div panel-name="test-xml-Hackathon_Full_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\kk\OneDrive\Desktop\Hackthon\Hackathon\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;4&quot; name=&quot;Hackathon Full Suite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.hackathon.listeners.ExtentTestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;4&quot; name=&quot;API Tests&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;api&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;packages&gt;
+      &lt;package name=&quot;com.hackathon.api&quot;/&gt;
+    &lt;/packages&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.hackathon.api.AuthAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.ErrorHandlingAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.WorkflowAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.WorkflowApprovalAPITest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.api.BaseApi&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- API Tests --&gt;
+  &lt;test thread-count=&quot;4&quot; name=&quot;Security Tests&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;security&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;packages&gt;
+      &lt;package name=&quot;com.hackathon.security&quot;/&gt;
+    &lt;/packages&gt;
+  &lt;/test&gt; &lt;!-- Security Tests --&gt;
+  &lt;test thread-count=&quot;4&quot; name=&quot;UI Tests&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;ui&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;packages&gt;
+      &lt;package name=&quot;com.hackathon.ui&quot;/&gt;
+    &lt;/packages&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.hackathon.ui.AdminDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.AdminUserTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.AdminWorkflowTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.BaseTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.LoginTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ManagerDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ManagerWorkflowTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ReportsTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ReviewerDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ReviewerWorkflowTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.SettingsTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ViewerDashboardTest&quot;/&gt;
+      &lt;class name=&quot;com.hackathon.ui.ViewerWorkflowTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- UI Tests --&gt;
+&lt;/suite&gt; &lt;!-- Hackathon Full Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Hackathon_Full_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Hackathon Full Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">API Tests (5 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Security Tests (0 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">UI Tests (13 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Hackathon_Full_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Hackathon Full Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">api</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanApproveWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanCreateWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">callInvalidEndpoint_shouldReturn404</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflowWithMalformedJson_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflowWithMissingFields_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">createWorkflowsFromJson_shouldReturn200</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">invalidWorkflowIdShouldReturn404</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithInvalidPassword_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithMissingFields_shouldReturn400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginWithValidCredentials_shouldReturnToken</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerCanRejectWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">requestWithInvalidToken_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">requestWithoutToken_shouldReturn401</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCannotApproveWithoutPermission</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCannotApproveWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCanOnlyViewWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCannotRejectWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerTryingToCreateWorkflow_shouldReturn403</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">ui</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanCreateAndViewWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanCreateEditAndDeleteUser</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanExportUsersAndWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanToggleThemeAndNotifications</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminCanUpdatePassword</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">adminShouldSeeAllTabs</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginAsAdmin_shouldRedirectToDashboard</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerCanCreateAndViewWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerCanExportUsersAndWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">managerShouldSeeLimitedTabs</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCanCreateAndViewWorkflow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerCanExportOnlyWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">reviewerShouldSeeLimitedTabs</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCanOnlyViewWorkflows</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerCannotExportAnything</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">viewerShouldSeeOnlyWorkflowTab</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Hackathon_Full_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Hackathon Full Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Hackathon_Full_Suite');
+function tableData_Hackathon_Full_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(44);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'callInvalidEndpoint_shouldReturn404')
+data.setCell(0, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(0, 3, 8320);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'createWorkflowsFromJson_shouldReturn200')
+data.setCell(1, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(1, 3, 2426);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'viewerCannotRejectWorkflow')
+data.setCell(2, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(2, 3, 2221);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'adminCanApproveWorkflow')
+data.setCell(3, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(3, 3, 2182);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'managerCanRejectWorkflow')
+data.setCell(4, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(4, 3, 2131);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'reviewerCannotApproveWorkflow')
+data.setCell(5, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(5, 3, 2120);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'reviewerCannotApproveWithoutPermission')
+data.setCell(6, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(6, 3, 1640);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'viewerCanOnlyViewWorkflows')
+data.setCell(7, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(7, 3, 1289);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(8, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(8, 3, 1235);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'adminCanCreateWorkflow')
+data.setCell(9, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(9, 3, 1122);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'createWorkflowWithMalformedJson_shouldReturn400')
+data.setCell(10, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(10, 3, 1119);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'createWorkflowWithMissingFields_shouldReturn400')
+data.setCell(11, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(11, 3, 1118);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'viewerTryingToCreateWorkflow_shouldReturn403')
+data.setCell(12, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(12, 3, 1113);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'invalidWorkflowIdShouldReturn404')
+data.setCell(13, 2, 'com.hackathon.api.WorkflowApprovalAPITest')
+data.setCell(13, 3, 1096);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'createWorkflow_withMalformedPayload_shouldReturn400')
+data.setCell(14, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(14, 3, 1057);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'createWorkflow_withMalformedPayload_shouldReturn400')
+data.setCell(15, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(15, 3, 1047);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'callInvalidEndpoint_shouldReturn404')
+data.setCell(16, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(16, 3, 1039);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(17, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(17, 3, 815);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(18, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(18, 3, 592);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'loginWithValidCredentials_shouldReturnToken')
+data.setCell(19, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(19, 3, 582);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'createWorkflow_withInvalidToken_shouldReturn401')
+data.setCell(20, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(20, 3, 579);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'loginWithInvalidPassword_shouldReturn401')
+data.setCell(21, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(21, 3, 578);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'createWorkflow_withInvalidToken_shouldReturn401')
+data.setCell(22, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(22, 3, 522);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'loginWithMissingFields_shouldReturn400')
+data.setCell(23, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(23, 3, 488);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'requestWithoutToken_shouldReturn401')
+data.setCell(24, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(24, 3, 462);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'getWorkflows_withoutAuthHeader_shouldReturn401')
+data.setCell(25, 2, 'com.hackathon.api.WorkflowAPITest')
+data.setCell(25, 3, 457);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'requestWithInvalidToken_shouldReturn401')
+data.setCell(26, 2, 'com.hackathon.api.ErrorHandlingAPITest')
+data.setCell(26, 3, 450);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'getWorkflows_withoutAuthHeader_shouldReturn401')
+data.setCell(27, 2, 'com.hackathon.api.AuthAPITest')
+data.setCell(27, 3, 450);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'adminCanToggleThemeAndNotifications')
+data.setCell(28, 2, 'com.hackathon.ui.SettingsTest')
+data.setCell(28, 3, 1);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'viewerShouldSeeOnlyWorkflowTab')
+data.setCell(29, 2, 'com.hackathon.ui.ViewerDashboardTest')
+data.setCell(29, 3, 1);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'adminCanCreateAndViewWorkflow')
+data.setCell(30, 2, 'com.hackathon.ui.AdminWorkflowTest')
+data.setCell(30, 3, 0);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'viewerCanOnlyViewWorkflows')
+data.setCell(31, 2, 'com.hackathon.ui.ViewerWorkflowTest')
+data.setCell(31, 3, 0);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'adminCanExportUsersAndWorkflows')
+data.setCell(32, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(32, 3, 0);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'adminShouldSeeAllTabs')
+data.setCell(33, 2, 'com.hackathon.ui.AdminDashboardTest')
+data.setCell(33, 3, 0);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'viewerCannotExportAnything')
+data.setCell(34, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(34, 3, 0);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'adminCanCreateEditAndDeleteUser')
+data.setCell(35, 2, 'com.hackathon.ui.AdminUserTest')
+data.setCell(35, 3, 0);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'managerCanExportUsersAndWorkflows')
+data.setCell(36, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(36, 3, 0);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'loginAsAdmin_shouldRedirectToDashboard')
+data.setCell(37, 2, 'com.hackathon.ui.LoginTest')
+data.setCell(37, 3, 0);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'adminCanUpdatePassword')
+data.setCell(38, 2, 'com.hackathon.ui.SettingsTest')
+data.setCell(38, 3, 0);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'managerCanCreateAndViewWorkflow')
+data.setCell(39, 2, 'com.hackathon.ui.ManagerWorkflowTest')
+data.setCell(39, 3, 0);
+data.setCell(40, 0, 40)
+data.setCell(40, 1, 'managerShouldSeeLimitedTabs')
+data.setCell(40, 2, 'com.hackathon.ui.ManagerDashboardTest')
+data.setCell(40, 3, 0);
+data.setCell(41, 0, 41)
+data.setCell(41, 1, 'reviewerCanExportOnlyWorkflows')
+data.setCell(41, 2, 'com.hackathon.ui.ReportsTest')
+data.setCell(41, 3, 0);
+data.setCell(42, 0, 42)
+data.setCell(42, 1, 'reviewerCanCreateAndViewWorkflow')
+data.setCell(42, 2, 'com.hackathon.ui.ReviewerWorkflowTest')
+data.setCell(42, 3, 0);
+data.setCell(43, 0, 43)
+data.setCell(43, 1, 'reviewerShouldSeeLimitedTabs')
+data.setCell(43, 2, 'com.hackathon.ui.ReviewerDashboardTest')
+data.setCell(43, 3, 0);
+window.suiteTableData['Hackathon_Full_Suite']= { tableData: data, tableDiv: 'times-div-Hackathon_Full_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 38 seconds</span>
+              <div id="times-div-Hackathon_Full_Suite">
+              </div> <!-- times-div-Hackathon_Full_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Hackathon_Full_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Hackathon Full Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Hackathon_Full_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">5 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.hackathon.api.AuthAPITest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">loginWithMissingCredentials_shouldReturn400</span>
+                <br/>
+                <span class="ignored-method-name">loginWithInvalidCredentials_shouldReturn401</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.hackathon.api.WorkflowAPITest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">createWorkflow_withXSSPayload_shouldBeSanitizedOrRejected</span>
+                <br/>
+                <span class="ignored-method-name">createWorkflow_withSQLInjection_shouldReturn400OrSanitize</span>
+                <br/>
+                <span class="ignored-method-name">viewerCannotCreateWorkflow_shouldReturn403</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Hackathon_Full_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.AuthAPITest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                <span class="method-start">8390 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                <span class="method-start">8980 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                <span class="method-start">10033 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithInvalidPassword_shouldReturn401</span>
+                <span class="method-start">10489 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithMissingFields_shouldReturn400</span>
+                <span class="method-start">11070 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(admin@example.com, admin123)</span>
+                <span class="method-start">11579 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(manager@example.com, manager123)</span>
+                <span class="method-start">12820 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(reviewer@example.com, reviewer123)</span>
+                <span class="method-start">13405 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">loginWithValidCredentials_shouldReturnToken(viewer@example.com, viewer123)</span>
+                <span class="method-start">13999 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.ErrorHandlingAPITest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflowWithMalformedJson_shouldReturn400</span>
+                <span class="method-start">14820 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">requestWithInvalidToken_shouldReturn401</span>
+                <span class="method-start">15943 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">requestWithoutToken_shouldReturn401</span>
+                <span class="method-start">16395 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">viewerTryingToCreateWorkflow_shouldReturn403</span>
+                <span class="method-start">16859 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.WorkflowAPITest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">adminCanCreateWorkflow</span>
+                <span class="method-start">17977 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">callInvalidEndpoint_shouldReturn404</span>
+                <span class="method-start">19104 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflowWithMissingFields_shouldReturn400</span>
+                <span class="method-start">20149 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withInvalidToken_shouldReturn401</span>
+                <span class="method-start">21272 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createWorkflow_withMalformedPayload_shouldReturn400</span>
+                <span class="method-start">21796 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">createWorkflowsFromJson_shouldReturn200</span>
+                <span class="method-start">22856 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">getWorkflows_withoutAuthHeader_shouldReturn401</span>
+                <span class="method-start">25286 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">reviewerCannotApproveWithoutPermission</span>
+                <span class="method-start">25746 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">viewerCanOnlyViewWorkflows</span>
+                <span class="method-start">27390 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.api.WorkflowApprovalAPITest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">adminCanApproveWorkflow</span>
+                <span class="method-start">28681 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">invalidWorkflowIdShouldReturn404</span>
+                <span class="method-start">30865 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">managerCanRejectWorkflow</span>
+                <span class="method-start">31962 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">reviewerCannotApproveWorkflow</span>
+                <span class="method-start">34098 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">viewerCannotRejectWorkflow</span>
+                <span class="method-start">36221 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.AdminDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.AdminDashboardTest.adminShouldSeeAllTabs(), org.testng.TestRunner@3ca17...)</span>
+                <span class="method-start">38611 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">39449 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.AdminUserTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.AdminUserTest.adminCanCreateEditAndDeleteUser(), org.testng.TestRunner@...)</span>
+                <span class="method-start">39454 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">40395 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.AdminWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.AdminWorkflowTest.adminCanCreateAndViewWorkflow(), org.testng.TestRunne...)</span>
+                <span class="method-start">40398 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">40948 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.LoginTest.loginAsAdmin_shouldRedirectToDashboard(), org.testng.TestRunn...)</span>
+                <span class="method-start">40950 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">42555 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ManagerDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ManagerDashboardTest.managerShouldSeeLimitedTabs(), org.testng.TestRunn...)</span>
+                <span class="method-start">42556 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">43166 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ManagerWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ManagerWorkflowTest.managerCanCreateAndViewWorkflow(), org.testng.TestR...)</span>
+                <span class="method-start">43167 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">43643 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ReportsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.adminCanExportUsersAndWorkflows(), org.testng.TestRunner@3c...)</span>
+                <span class="method-start">43644 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">44373 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.managerCanExportUsersAndWorkflows(), org.testng.TestRunner@...)</span>
+                <span class="method-start">44375 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">44973 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.reviewerCanExportOnlyWorkflows(), org.testng.TestRunner@3ca...)</span>
+                <span class="method-start">44975 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">45574 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ReportsTest.viewerCannotExportAnything(), org.testng.TestRunner@3ca1794...)</span>
+                <span class="method-start">45575 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">46027 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ReviewerDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ReviewerDashboardTest.reviewerShouldSeeLimitedTabs(), org.testng.TestRu...)</span>
+                <span class="method-start">46028 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">46498 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ReviewerWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ReviewerWorkflowTest.reviewerCanCreateAndViewWorkflow(), org.testng.Tes...)</span>
+                <span class="method-start">46502 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">47036 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.SettingsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.SettingsTest.adminCanToggleThemeAndNotifications(), org.testng.TestRunn...)</span>
+                <span class="method-start">47038 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">47544 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.SettingsTest.adminCanUpdatePassword(), org.testng.TestRunner@3ca17943, ...)</span>
+                <span class="method-start">47545 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">48005 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ViewerDashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ViewerDashboardTest.viewerShouldSeeOnlyWorkflowTab(), org.testng.TestRu...)</span>
+                <span class="method-start">48009 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">48512 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.hackathon.ui.ViewerWorkflowTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(public void com.hackathon.ui.ViewerWorkflowTest.viewerCanOnlyViewWorkflows(), org.testng.TestRunner@...)</span>
+                <span class="method-start">48517 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">49000 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

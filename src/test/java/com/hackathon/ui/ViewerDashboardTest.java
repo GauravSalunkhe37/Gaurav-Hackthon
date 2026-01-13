@@ -1,21 +1,24 @@
 package com.hackathon.ui;
 
-import com.hackathon.base.BaseTest;
+import com.hackathon.pages.DashboardPage;
+import com.hackathon.pages.LoginPage;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class ViewerDashboardTest extends BaseTest {
 
-    @Test
+    @Test(groups = {"ui"})
     public void viewerShouldSeeOnlyWorkflowTab() {
         LoginPage loginPage = new LoginPage(driver);
+        loginPage.openLoginPage();
         loginPage.loginAs("viewer@example.com", "viewer123");
 
-        DashboardPage dashboardPage = new DashboardPage(driver);
+        DashboardPage dashboard = new DashboardPage(driver);
 
-        Assert.assertFalse(dashboardPage.isUsersTabVisible(), "Users tab should NOT be visible to Viewer");
-        Assert.assertTrue(dashboardPage.isWorkflowsTabVisible(), "Workflows tab should be visible to Viewer");
-        Assert.assertFalse(dashboardPage.isReportsTabVisible(), "Reports tab should NOT be visible to Viewer");
-        Assert.assertFalse(dashboardPage.isSettingsTabVisible(), "Settings tab should NOT be visible to Viewer");
+        Assert.assertTrue(dashboard.isDashboardTabVisible());
+        Assert.assertTrue(dashboard.isWorkflowsTabVisible());
+        Assert.assertFalse(dashboard.isUsersTabVisible());
+        Assert.assertFalse(dashboard.isReportsTabVisible());
+        Assert.assertFalse(dashboard.isSettingsTabVisible());
     }
 }

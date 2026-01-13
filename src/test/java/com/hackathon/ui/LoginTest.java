@@ -1,24 +1,19 @@
 package com.hackathon.ui;
 
-import com.hackathon.base.BaseTest;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
+import com.hackathon.pages.LoginPage;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-import java.time.Duration;
-
 public class LoginTest extends BaseTest {
 
-    @Test
+    @Test(groups = {"ui"})
     public void loginAsAdmin_shouldRedirectToDashboard() {
         LoginPage loginPage = new LoginPage(driver);
+        loginPage.openLoginPage();
         loginPage.loginAs("admin@example.com", "admin123");
 
-        // Wait until URL contains "dashboard"
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        boolean urlMatched = wait.until(ExpectedConditions.urlContains("dashboard"));
+        String currentUrl = driver.getCurrentUrl();
 
-        Assert.assertTrue(urlMatched, "Dashboard URL not loaded. Current URL: " + driver.getCurrentUrl());
+        Assert.assertTrue(currentUrl.contains("dashboard"), "Expected to be on dashboard, but was: " + currentUrl);
     }
 }
